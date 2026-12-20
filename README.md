@@ -3,7 +3,7 @@ A  browser playground for testing prompt-injection resilience, heuristic guardra
 
 Try it here👇
 
-https://anin-mar.github.io/CipherTrap-AI-safety/
+
 
 ## What It Does
 - Lets you test prompts and mutations interactively inside `index.html`.
