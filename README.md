@@ -1,6 +1,8 @@
 # CipherTrap-AI-safety
 A  browser playground for testing prompt-injection resilience, heuristic guardrails, and obfuscation/framing edge cases locally — without calling external LLM APIs or touching live targets.
+
 Try it here👇
+https://anin-mar.github.io/CipherTrap-AI-safety/
 
 ## What It Does
 - Lets you test prompts and mutations interactively inside `index.html`.
