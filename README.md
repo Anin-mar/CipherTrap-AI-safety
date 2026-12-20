@@ -1,6 +1,6 @@
 # CipherTrap-AI-safety
-
-A single-file browser playground for testing prompt-injection resilience, heuristic guardrails, and obfuscation/framing edge cases locally—without calling external LLM APIs or touching live targets.
+A  browser playground for testing prompt-injection resilience, heuristic guardrails, and obfuscation/framing edge cases locally — without calling external LLM APIs or touching live targets.
+Try it here👇
 
 ## What It Does
 - Lets you test prompts and mutations interactively inside `index.html`.
@@ -23,3 +23,11 @@ A single-file browser playground for testing prompt-injection resilience, heuris
 - Tighten normalization rules for leetspeak, separator noise, and encoding wrappers.
 - Add a benign-control pass check to track false positives alongside bypass catches.
 - Keep the live GitHub Pages deployment synced with the latest `index.html` commit.
+
+## Build using
+- HTML
+- CSS
+- vanilla JavaScript
+
+## Tool used
+- Codex
