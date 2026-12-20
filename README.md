@@ -4,6 +4,8 @@ A dual-tab browser workspace for testing AI safety and draft hygiene locally—w
 
 Try it here👇
 
+https://anin-mar.github.io/CipherTrap-AI-safety/
+
 ## Tabs & Features
 - **CipherTrap** — Interactive attack & guardrail playground for testing prompt-injection resilience, framing/encoding transforms, defense layer toggles, and local risk verdicts.
 - **DiffGuard** — Local heuristic draft scanner with rule toggles, a **Scan Draft** check, a **0–100** readiness score, and line-numbered findings.
