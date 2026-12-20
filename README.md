@@ -1,36 +1,25 @@
-# CipherTrap-AI-safety
-A  browser playground for testing prompt-injection resilience, heuristic guardrails, and obfuscation/framing edge cases locally — without calling external LLM APIs or touching live targets.
+# CipherTrap-AI-safety 🚨🤖
+
+A dual-tab browser workspace for testing AI safety and draft hygiene locally—without calling external LLM APIs or touching live targets.
 
 Try it here👇
 
-
-
-## What It Does
-- Lets you test prompts and mutations interactively inside `index.html`.
-- Evaluates risk scores, defense toggles, and multi-turn / framing scenarios in the browser.
-- Helps visualize where naive rules slip (e.g., character swaps, spacing, encodings, or roleplay wrappers) before shipping guardrails.
+## Tabs & Features
+- **CipherTrap** — Interactive attack & guardrail playground for testing prompt-injection resilience, framing/encoding transforms, defense layer toggles, and local risk verdicts.
+- **DiffGuard** — Local heuristic draft scanner with rule toggles, a **Scan Draft** check, a **0–100** readiness score, and line-numbered findings.
 
 ## Project Structure
-- `index.html` — Self-contained UI, mutation/framing controls, and client-side scoring logic.
-- `README.md` — Project overview and usage notes.
+- `index.html` — Single-file UI, both workspace tabs, transforms, and client-side heuristic logic.
+- `README.md` — Project overview, scope, and usage notes.
 
 ## Running Locally
 1. Clone or download the repository.
-2. Open `index.html` directly in a browser (Chrome, Edge, Firefox, etc.), or serve the folder with a local static server.
+2. Open `index.html` directly in a browser, or serve the folder with a local static server.
 
 ## Scope & Safety Notes
-- Built as a local defensive simulation and regression sandbox for **GenHacks** (*AI, Agentic Systems, Cybersecurity, and Dev Tools*).
-- Uses synthetic/local checks only; not intended for unauthorized testing or live exploitation.
+- Built as a local defensive simulation for **GenHacks** (*AI, Agentic Systems, Cybersecurity, and Dev Tools*).
+- Uses synthetic/local heuristic checks only; not a full AST/secret scanner, live repo auditor, or unauthorized testing tool.
 
-## Roadmap / Next Tweaks
-- Tighten normalization rules for leetspeak, separator noise, and encoding wrappers.
-- Add a benign-control pass check to track false positives alongside bypass catches.
-- Keep the live GitHub Pages deployment synced with the latest `index.html` commit.
-
-## Build using
-- HTML
-- CSS
-- vanilla JavaScript
-
-## Tool used
-- Codex
+## Built With
+- HTML, CSS, and vanilla JavaScript
+- Codex (prototyping/scaffolding), Gemini (editing the html)  and GitHub / GitHub Pages
