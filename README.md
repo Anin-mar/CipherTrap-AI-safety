@@ -1,6 +1,6 @@
 # CipherTrap-AI-safety 🚨🤖
 
-A dual-tab browser workspace for testing AI safety and draft hygiene locally—without calling external LLM APIs or touching live targets.
+A dual-tab browser workspace for testing AI safety and draft hygiene locally — without using external LLM APIs or touching live targets.
 
 Try it here👇
 
@@ -15,8 +15,9 @@ https://anin-mar.github.io/CipherTrap-AI-safety/
 - `README.md` — Project overview, scope, and usage notes.
 
 ## Running Locally
-1. Clone or download the repository.
+1. Download the repository.
 2. Open `index.html` directly in a browser, or serve the folder with a local static server.
+3. Try as you want.
 
 ## Scope & Safety Notes
 - Built as a local defensive simulation for **GenHacks** (*AI, Agentic Systems, Cybersecurity, and Dev Tools*).
