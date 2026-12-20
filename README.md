@@ -2,6 +2,7 @@
 A  browser playground for testing prompt-injection resilience, heuristic guardrails, and obfuscation/framing edge cases locally — without calling external LLM APIs or touching live targets.
 
 Try it here👇
+
 https://anin-mar.github.io/CipherTrap-AI-safety/
 
 ## What It Does
